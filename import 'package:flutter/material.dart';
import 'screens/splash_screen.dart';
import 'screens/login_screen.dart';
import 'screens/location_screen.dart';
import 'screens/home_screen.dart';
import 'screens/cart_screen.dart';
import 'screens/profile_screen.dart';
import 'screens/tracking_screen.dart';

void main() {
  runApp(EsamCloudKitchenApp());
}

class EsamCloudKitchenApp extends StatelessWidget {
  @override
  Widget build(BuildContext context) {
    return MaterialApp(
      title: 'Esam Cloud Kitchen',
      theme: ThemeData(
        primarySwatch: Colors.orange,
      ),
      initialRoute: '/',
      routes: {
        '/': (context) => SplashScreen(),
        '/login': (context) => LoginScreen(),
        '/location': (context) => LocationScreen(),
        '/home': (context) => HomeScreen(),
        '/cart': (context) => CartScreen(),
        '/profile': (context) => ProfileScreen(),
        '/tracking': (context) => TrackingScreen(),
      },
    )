@@ -1,0 +1,34 @@
+import 'package:flutter/material.dart';
+import 'screens/splash_screen.dart';
+import 'screens/login_screen.dart';
+import 'screens/location_screen.dart';
+import 'screens/home_screen.dart';
+import 'screens/cart_screen.dart';
+import 'screens/profile_screen.dart';
+import 'screens/tracking_screen.dart';
+
+void main() {
+  runApp(EsamCloudKitchenApp());
+}
+
+class EsamCloudKitchenApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Esam Cloud Kitchen',
+      theme: ThemeData(
+        primarySwatch: Colors.orange,
+      ),
+      initialRoute: '/',
+      routes: {
+        '/': (context) => SplashScreen(),
+        '/login': (context) => LoginScreen(),
+        '/location': (context) => LocationScreen(),
+        '/home': (context) => HomeScreen(),
+        '/cart': (context) => CartScreen(),
+        '/profile': (context) => ProfileScreen(),
+        '/tracking': (context) => TrackingScreen(),
+      },
+    );
+  }
+}
